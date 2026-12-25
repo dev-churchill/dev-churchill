@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Churchill Opiyo 👋
 
-<!--
-**dev-churchill/dev-churchill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ICT professional from Kenya, Diploma in ICT from Mawego National Polytechnic.
+I build frontend websites and Android apps, and I support users and systems.
 
-Here are some ideas to get you started:
+## Experience
+- ICT Attachee - Kenya National Highways Authority (KeNHA)
+- ICT Attachee - Kenya Industrial Research and Development Institute (KIRDI)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- IT Support, User Support & Helpdesk
+- Computer Repair & Maintenance
+- IP Configuration & Networking Basics
+- HTML, CSS, JavaScript
+- Kotlin 
+- Software Installation & System Maintenance
+
+## Currently Building
+- Beba Blocks - a matatu-themed block puzzle game
+- Frontend website projects
+
+## Connect
+- GitHub: github.com/dev-churchill
